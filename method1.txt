@@ -1,0 +1,19 @@
+hello learns,!
+It is the first method of authentication bypass using 
+requests library of python.
+
+_______
+
+In this methond we have to learn about endpoints first.
+They are the end parts of a url.
+Imagine, There is a hotel having many kitchens
+consider them as endpoints.In the front side there is a lot
+of security while in the kitchen there is not much security
+as the front gate of the website has. If a devoloper missed 
+to add security in the kiten(endpoints) we can just casually 
+enter there and gain access.
+
+
+_______
+
+
